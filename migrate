@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+export DATABASE_URL="${MIGRATION_DATABASE_URL:?Attach a PostgreSQL migration binding first}"
+exec /app/laravel-rust-postgres migrate --force

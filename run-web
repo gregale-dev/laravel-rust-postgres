@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+export SERVER_HOST=0.0.0.0 SERVER_PORT="${PORT:-8080}"
+exec /app/laravel-rust-postgres

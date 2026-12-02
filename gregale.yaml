@@ -1,0 +1,4 @@
+hosting:
+  health: /up
+release:
+  command: /app/migrate

@@ -1,0 +1,6 @@
+.env
+.env.*
+target/
+
+# Gregale local project context
+.gregale/
